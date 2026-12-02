@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Monochrome laurel leaves -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M31,74 C23,66 21,54 24,42 C26,46 27,51 27,56 C29,51 31,46 31,40 C33,45 33,51 32,56 C33,62 36,68 41,72 C37,74 34,75 31,74 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M77,74 C85,66 87,54 84,42 C82,46 81,51 81,56 C79,51 77,46 77,40 C75,45 75,51 76,56 C75,62 72,68 67,72 C71,74 74,75 77,74 Z" />
+
+    <!-- Crown -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M45,27 L47,21 L51.5,24.5 L54,19.5 L56.5,24.5 L61,21 L63,27 Z" />
+
+    <!-- Shield & Ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,28 L72,35 L72,53 C72,64 63,72 54,76 C45,72 36,64 36,53 L36,35 Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3.2" />
+
+    <!-- AI Circuit traces & nodes -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M45,50 L50,45 L58,45 L63,50 M50,55 L54,59 L58,55 M54,40 L54,59"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.0" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,38 A2.0,2.0 0 1,1 53.99,38 Z M45,48 A2.0,2.0 0 1,1 44.99,48 Z M63,48 A2.0,2.0 0 1,1 62.99,48 Z M54,57 A2.2,2.2 0 1,1 53.99,57 Z" />
+</vector>

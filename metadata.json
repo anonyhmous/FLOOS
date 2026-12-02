@@ -1,0 +1,6 @@
+{
+  "name": "بوت الإمبراطور",
+  "description": "بوت ذكاء اصطناعي ذاتي التحكم للعب إمبراطورية الجنيه والتعلم المستمر عبر خدمة إمكانية الوصول",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

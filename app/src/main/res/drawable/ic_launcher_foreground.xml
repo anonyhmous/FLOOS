@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Left laurel wreath arc -->
+    <path
+        android:fillColor="#FFE5B842"
+        android:pathData="M31,74 C23,66 21,54 24,42 C26,46 27,51 27,56 C29,51 31,46 31,40 C33,45 33,51 32,56 C33,62 36,68 41,72 C37,74 34,75 31,74 Z" />
+    <path
+        android:fillColor="#FFF5CE5E"
+        android:pathData="M24,52 C21,47 21,41 24,36 C26,40 27,45 26,50 Z" />
+
+    <!-- Right laurel wreath arc -->
+    <path
+        android:fillColor="#FFE5B842"
+        android:pathData="M77,74 C85,66 87,54 84,42 C82,46 81,51 81,56 C79,51 77,46 77,40 C75,45 75,51 76,56 C75,62 72,68 67,72 C71,74 74,75 77,74 Z" />
+    <path
+        android:fillColor="#FFF5CE5E"
+        android:pathData="M84,52 C87,47 87,41 84,36 C82,40 81,45 82,50 Z" />
+
+    <!-- Bottom laurel ribbon join -->
+    <path
+        android:fillColor="#FFD49B27"
+        android:pathData="M39,74 Q54,82 69,74 L67,77 Q54,85 41,77 Z" />
+
+    <!-- Central Imperial Shield + Gold Coin Medallion -->
+    <path android:pathData="M54,28 L72,35 L72,53 C72,64 63,72 54,76 C45,72 36,64 36,53 L36,35 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="72"
+                android:endY="76"
+                android:startX="36"
+                android:startY="28"
+                android:type="linear">
+                <item android:color="#FFFFE484" android:offset="0.0" />
+                <item android:color="#FFE5B842" android:offset="0.55" />
+                <item android:color="#FFA67614" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner dark navy coin core -->
+    <path
+        android:fillColor="#FF0D1B38"
+        android:pathData="M54,32.5 A17.5,17.5 0 1,1 53.99,32.5 Z" />
+
+    <!-- Inner gold ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,35 A15,15 0 1,1 53.99,35 Z"
+        android:strokeColor="#FFF5CE5E"
+        android:strokeWidth="1.4" />
+
+    <!-- Crown crest above coin -->
+    <path
+        android:fillColor="#FFFFE484"
+        android:pathData="M45,27 L47,21 L51.5,24.5 L54,19.5 L56.5,24.5 L61,21 L63,27 Z" />
+
+    <!-- AI neural circuit traces inside coin -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M45,50 L50,45 L58,45 L63,50 M50,55 L54,59 L58,55 M54,40 L54,59"
+        android:strokeColor="#FF60A5FA"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="1.6" />
+
+    <!-- Neural glowing nodes -->
+    <path
+        android:fillColor="#FFFFE484"
+        android:pathData="M54,38.2 A1.8,1.8 0 1,1 53.99,38.2 Z" />
+    <path
+        android:fillColor="#FF60A5FA"
+        android:pathData="M45,48.2 A1.8,1.8 0 1,1 44.99,48.2 Z" />
+    <path
+        android:fillColor="#FF60A5FA"
+        android:pathData="M63,48.2 A1.8,1.8 0 1,1 62.99,48.2 Z" />
+    <path
+        android:fillColor="#FFFFE484"
+        android:pathData="M54,57.2 A2.0,2.0 0 1,1 53.99,57.2 Z" />
+    <path
+        android:fillColor="#FF2DD4BF"
+        android:pathData="M50,53.5 A1.5,1.5 0 1,1 49.99,53.5 Z" />
+    <path
+        android:fillColor="#FF2DD4BF"
+        android:pathData="M58,53.5 A1.5,1.5 0 1,1 57.99,53.5 Z" />
+</vector>
